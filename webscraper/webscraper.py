@@ -45,7 +45,7 @@ def localize_resource(match):
 
 def main():
     for problem in range(1, MAX_PROBLEM + 1):
-        destination = PROBLEMS / f"p{problem:03}.html"
+        destination = PROBLEMS / f"p{problem:04}.html"
         if destination.exists():
             continue
 
