@@ -1,4 +1,4 @@
 # project-euler
-project-euler 🔢: all **785** problems and my solutions to **108** of them
+project-euler 🔢: all **1021** problems and my solutions to **108** of them
 
-The problems on [Project Euler](https://projecteuler.net/) website are used here under a Creative Commons (CC) Licence.
+The problem statements come from [Project Euler](https://projecteuler.net/) and are licensed under [CC BY-NC-SA 4.0](https://projecteuler.net/copyright).
